@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canyon Courier — a desert canyon flight game</title>
+<link rel="stylesheet" href="./css/style.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three.module.min.js"
+  }
+}
+</script>
+</head>
+<body>
+<div id="scene"></div>
+<canvas id="hud"></canvas>
+
+<div id="menu" class="overlay">
+  <div class="panel">
+    <h1>CANYON COURIER</h1>
+    <p class="tagline">Thread the rings, mind your fuel, stick the landing.</p>
+    <div id="mission-list"></div>
+    <div class="controls">
+      <div><b>W / S</b> throttle</div>
+      <div><b>A / D</b> or <b>← / →</b> roll</div>
+      <div><b>↑ / ↓</b> pitch</div>
+      <div><b>R</b> restart &nbsp; <b>P</b> pause &nbsp; <b>M</b> sound</div>
+    </div>
+    <p class="foot">A bush plane, a desert canyon, one strip. All art and sound made for this game — no files borrowed.</p>
+    <button id="mute-btn" class="small-btn">Sound: on (M)</button>
+  </div>
+</div>
+
+<div id="result" class="overlay hidden">
+  <div class="panel">
+    <h1 id="result-title">LANDED</h1>
+    <div id="result-stats"></div>
+    <p id="result-note" class="tagline"></p>
+    <button id="again-btn" class="mission-btn">Fly again</button>
+    <button id="menu-btn" class="mission-btn">Back to menu</button>
+  </div>
+</div>
+
+<div id="pause" class="overlay hidden">
+  <div class="panel">
+    <h1>PAUSED</h1>
+    <p class="tagline">Press P to keep flying.</p>
+    <button id="resume-btn" class="mission-btn">Resume</button>
+  </div>
+</div>
+
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
