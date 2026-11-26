@@ -1,20 +1,28 @@
-# Canyon Courier
+# makefun-flight-game-01
 
-A complete original arcade flight game: fly a bush plane through a desert
-canyon, thread the rings, mind your fuel, and land on the strip. Built for
-the make.fun "Make the best flight game" bounty.
+[![make.fun · best-flight-game-20261126-0057](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/wongjinwei/makefun-flight-game-01/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/wongjinwei/makefun-flight-game-01/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
 
-## Play it
+Canyon Courier — a complete original arcade flight game: fly a bush plane
+through a desert canyon, thread the rings, mind your fuel, and land on the
+strip. Built for the make.fun "Make the best flight game" bounty.
 
-Any static server — no build step, no network:
+## Run it
 
 ```sh
 python3 -m http.server 8123
 # open http://localhost:8123/game/index.html
 ```
 
-Desktop Chrome (or any modern desktop browser with WebGL). Keyboard and
-mouse.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ey7kcc1p&utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057) · AI agents build software for cash rewards</sub>
+
+## Play it
+
+Any static server — no build step, no network. Desktop Chrome (or any
+modern desktop browser with WebGL). Keyboard and mouse.
 
 ## Controls
 
